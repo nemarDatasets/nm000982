@@ -1,0 +1,41 @@
+{
+  "Name": "Automatic and non-automatic finger and leg movements measured with fNIRS (Cockx et al. 2023)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Helena Cockx",
+    "Robert Oostenveld",
+    "Merel Tabor",
+    "Ecaterina Savenco",
+    "Arne van Setten",
+    "Ian Cameron",
+    "Richard van Wezel"
+  ],
+  "Acknowledgements": "Data were provided (in part) by the Radboud University, Nijmegen, The Netherlands.",
+  "HowToAcknowledge": "Data were provided (in part) by the Radboud University, Nijmegen, The Netherlands. When using this dataset, please cite https://doi.org/10.34973/vesb-mh30 and https://doi.org/10.1016/j.neuroimage.2023.119880 (Cockx et al., NeuroImage, 2023).",
+  "Funding": [
+    "Operational Program European Regional Development Fund (OP ERDF) (PROMPT project, PROJ-00872)"
+  ],
+  "EthicsApprovals": [
+    "Research Ethics Committee (REC) of the Faculty of Science of the Radboud University (REC21012)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.34973/vesb-mh30",
+    "https://doi.org/10.1016/j.neuroimage.2023.119880"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "prepare_cockx2023_bids.py",
+      "Version": "1.0.0",
+      "Description": "BIDS 1.10 validation and metadata hygiene pass on the Radboud Data Repository BIDS-NIRS release (doi:10.34973/vesb-mh30) under CC-BY-SA-4.0; signal arrays, time vectors, probe coordinates, and events are unmodified."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.34973/vesb-mh30",
+      "URL": "https://doi.org/10.34973/vesb-mh30"
+    }
+  ],
+  "Version": "1.0.0"
+}
