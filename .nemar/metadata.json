@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Automatic and non-automatic finger and leg movements measured with fNIRS (Cockx et al. 2023)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing automatic and non-automatic finger-tapping and foot-stepping sequences in a block design, with and without a concurrent dual task. Recordings used 24 long and 12 short-separation channels covering left primary motor, premotor, dorsolateral prefrontal and posterior parietal cortices. The data support investigation of leg and finger motor cortex activity and systemic artifact correction in fNIRS.",
+  "methods_description": "Participants tapped a 12-digit sequence with right-hand fingers on a numeric keypad or stepped it with the right foot on four floor pads. One sequence was practiced for 7 days beforehand (automatic) and the other only on the day of the experiment (non-automatic). Each task was performed with and without a dual task of counting the letter 'G'. fNIRS was recorded with a multichannel device (24 long and 12 short channels). Optode positions were extracted from 3D head scans made with a Structure Sensor, using MATLAB and FieldTrip.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Helena Cockx": {
       "orcid": "0000-0001-7782-7178"
@@ -14,6 +19,33 @@
     "Ian Cameron": {},
     "Richard van Wezel": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "finger tapping"
+    },
+    {
+      "term": "foot stepping"
+    },
+    {
+      "term": "motor automaticity"
+    },
+    {
+      "term": "dual-task"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.34973/vesb-mh30",
@@ -43,14 +75,11 @@
       "award_title": "PROMPT project"
     }
   ],
-  "title": "Automatic and non-automatic finger and leg movements measured with fNIRS (Cockx et al. 2023)",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "2.92 GB (193 files)"
   ],
@@ -58,34 +87,8 @@
     ".json",
     ".py",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing automatic and non-automatic finger tapping and foot stepping sequences in a block design. Sequences were either practiced for a week beforehand (automatic) or only on the day of the experiment (non-automatic), and were performed with or without a concurrent letter-counting dual task. Recordings used 24 long and 12 short separation channels covering motor, premotor, prefrontal and parietal regions, and the dataset includes 3D optode positions.",
-  "methods_description": "Participants tapped a 12-digit sequence with right-hand fingers on a numeric keypad or stepped on four floor pads with the right foot. They did this under single-task and dual-task (counting the letter 'G' in a stream of letters) conditions. fNIRS was recorded with a multichannel device (24 long and 12 short channels) over left primary motor, left premotor, bilateral dorsolateral prefrontal and bilateral posterior parietal cortices. Optode and landmark positions were extracted from 3D head scans made with a Structure Sensor, using MATLAB and FieldTrip.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "motor cortex"
-    },
-    {
-      "term": "finger tapping"
-    },
-    {
-      "term": "leg movement"
-    },
-    {
-      "term": "automaticity"
-    },
-    {
-      "term": "dual-task"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "e52b40494797cf262a9eabcbf26ed08bc8e7754387afeb99b3652ac9f632ce6b"
+  "source_hash": "1349673d53ab258276597a31b6a3cffe70da5fcc13d3d2d158c1b9f929b85a16"
 }
