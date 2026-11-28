@@ -39,3 +39,6 @@ NEMAR BIDS-NIRS Mirror & Changes (CC-BY-SA-4.0)
 - Known upstream data notes:
   - `sub-10` is flagged `included=0` in `participants.tsv` (`more than half of the channels with SCI < 0.7`) and kept as released.
   - In `sub-69`, short-channel pair `S21_D9` has identical source and detector coordinates (zero distance) as released.
+
+## Data type
+- DatasetType set to derivative: the files hold processed data as released by the authors, not raw light intensity.

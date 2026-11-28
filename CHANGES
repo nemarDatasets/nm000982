@@ -1,3 +1,5 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the files hold processed data as released by the authors, not raw light intensity.
 1.0.0 2026-11-25
 	- Initial NEMAR BIDS-NIRS mirror of https://doi.org/10.34973/vesb-mh30 under CC-BY-SA-4.0.
 	- Fixed BIDS 1.10 validation issues (dataset_description.json syntax/keys, lowercase short_channel

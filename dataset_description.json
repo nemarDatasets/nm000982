@@ -1,7 +1,7 @@
 {
   "Name": "Automatic and non-automatic finger and leg movements measured with fNIRS (Cockx et al. 2023)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-SA-4.0",
   "Authors": [
     "Helena Cockx",
@@ -26,6 +26,10 @@
   ],
   "GeneratedBy": [
     {
+      "Name": "Original authors' processing",
+      "Description": "The upstream release provides processed fNIRS data (dOD), not raw light intensity. See the README for what the source states about how the values were derived."
+    },
+    {
       "Name": "prepare_cockx2023_bids.py",
       "Version": "1.0.0",
       "Description": "BIDS 1.10 validation and metadata hygiene pass on the Radboud Data Repository BIDS-NIRS release (doi:10.34973/vesb-mh30) under CC-BY-SA-4.0; signal arrays, time vectors, probe coordinates, and events are unmodified."
@@ -37,5 +41,5 @@
       "URL": "https://doi.org/10.34973/vesb-mh30"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
