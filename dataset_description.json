@@ -1,5 +1,5 @@
 {
-  "Name": "Automatic and non-automatic finger and leg movements measured with fNIRS (Cockx et al. 2023)",
+  "Name": "Automatic and non-automatic finger and leg movements measured with functional near-infrared spectroscopy (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-SA-4.0",
@@ -41,5 +41,5 @@
       "URL": "https://doi.org/10.34973/vesb-mh30"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
