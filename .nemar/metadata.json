@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Automatic and non-automatic finger and leg movements measured with functional near-infrared spectroscopy (fNIRS)",
-  "description": "This fNIRS dataset contains recordings from 24 participants performing automatic and non-automatic finger tapping and foot stepping sequences in a block design, with and without a concurrent dual-task (letter counting). Data were acquired with a multichannel system (24 long and 12 short separation channels) covering motor, premotor, prefrontal and posterior parietal regions, and include 3D optode positions from head scans. The dataset supports study of leg and finger motor cortex activity and systemic artifact correction in fNIRS.",
-  "methods_description": "Participants performed 12-digit sequences by tapping with the right-hand fingers on a numeric keypad or stepping with the right foot on four floor pads. One sequence was practiced for 5 minutes daily over the 7 days before the experiment (automatic), while the other was practiced only on the day of the experiment (non-automatic). Each task was performed with and without a dual-task of counting the letter 'G'. fNIRS was recorded with 24 long and 12 short separation channels over left M1, left premotor cortex, bilateral DLPFC and bilateral posterior parietal cortex. Optode and landmark positions were extracted from 3D head scans made with a Structure Sensor.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing automatic and non-automatic finger-tapping and foot-stepping sequences in a block design, with and without a dual task. Recordings used 24 long and 12 short separation channels covering left motor and premotor cortex, bilateral dorsolateral prefrontal cortex, and bilateral posterior parietal cortex. Processed data (dOD) are provided in BIDS-NIRS format together with 3D optode positions derived from head scans.",
+  "methods_description": "Participants tapped a 12-digit sequence with right-hand fingers on a keypad or stepped with the right foot on four floor pads. One sequence was practiced for 5 minutes daily for 7 days beforehand (automatic) and the other only on the day of the experiment (non-automatic). All tasks were performed with and without a dual task of counting the letter 'G' in a stream of letters. fNIRS was recorded with a multichannel device (24 long, 12 short channels). Optode and landmark positions were extracted from 3D head scans made with a Structure Sensor, using MATLAB and FieldTrip.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,24 +24,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "motor cortex"
     },
     {
       "term": "finger tapping"
     },
     {
-      "term": "leg movement"
+      "term": "foot stepping"
     },
     {
       "term": "automaticity"
     },
     {
-      "term": "dual-task"
+      "term": "dual task"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,10 +83,11 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".py",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f754e5c097c71f60a8f5d983f87d26e4bc432bf71b18998940f91b250b6603b7"
+  "source_hash": "c04c2162610fdae106ba1e871171fab7701ae33f6030ea21dc8e02aa44df2a2c"
 }
